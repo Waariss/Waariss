@@ -8,7 +8,9 @@
   <a href="mailto:waris.dam@outlook.com">Email</a>
 </p>
 
-I’m Waris. I work on **red teaming, AI security and application security**. My research asks how apps and AI agents decide whose permissions to use.
+I’m Waris, a **Security Research Engineer** with experience in enterprise banking security and cybersecurity consulting. My work includes vulnerability research, red teaming, and building security tools.
+
+I’m interested in **AI systems and agent security**, identity and authorization, and the security of applications, mobile devices, and operating systems. My applied AI research covers computer vision and deep learning.
 
 <table align="center">
   <tr>
