@@ -1,10 +1,10 @@
 <a href="https://waris-damkham.netlify.app/"><img src="./assets/bangkok.svg" width="100%" alt="Waris Damkham · Security Research Engineer · Bangkok, Thailand"></a>
 
 <p align="center">
-  <a href="https://waris-damkham.netlify.app/"><strong>Portfolio</strong></a> &nbsp;·&nbsp;
-  <a href="https://waris-damkham.netlify.app/#resume">Resume</a> &nbsp;·&nbsp;
-  <a href="https://waris-damkham.netlify.app/#blog">Blog</a> &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/waris-damkham/">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="https://waris-damkham.netlify.app/"><strong>Portfolio</strong></a> ·
+  <a href="https://waris-damkham.netlify.app/#resume">Resume</a> ·
+  <a href="https://waris-damkham.netlify.app/#blog">Blog</a> ·
+  <a href="https://www.linkedin.com/in/waris-damkham/">LinkedIn</a> ·
   <a href="mailto:waris.dam@outlook.com">Email</a>
 </p>
 
