@@ -8,22 +8,24 @@
   <a href="mailto:waris.dam@outlook.com">Email</a>
 </p>
 
-I’m Waris, a **Security Research Engineer** with experience in enterprise banking security and cybersecurity consulting. My work includes vulnerability research, red teaming, and building security tools.
+I’m Waris, a **Security Research Engineer** working at the intersection of **Security, AI, and Systems**.
 
-I’m interested in **AI systems and agent security**, identity and authorization, and the security of applications, mobile devices, and operating systems. My applied AI research covers computer vision and deep learning.
+My background is in offensive security, vulnerability research, and red teaming. I enjoy building security tools, developing practical systems, and turning research ideas into working software.
+
+I’m also exploring defensive security, infrastructure engineering, and the intersection of software and hardware.
 
 <table align="center">
   <tr>
     <td align="center" width="260"><strong>36</strong><br><a href="https://waris-damkham.netlify.app/#cves">CVEs</a></td>
     <td align="center" width="260"><strong>3</strong><br><a href="https://waris-damkham.netlify.app/#publications">Papers</a></td>
     <td align="center" width="260"><strong>20</strong><br><a href="https://waris-damkham.netlify.app/#projects">Projects</a></td>
-    <td align="center" width="260"><strong>86</strong><br><a href="https://waris-damkham.netlify.app/#certifications">Credentials</a></td>
+    <td align="center" width="260"><strong>87</strong><br><a href="https://waris-damkham.netlify.app/#certifications">Credentials</a></td>
   </tr>
 </table>
 
 ## Selected work
 
-- **[Black Hat India 2026 Briefings](https://waris-damkham.netlify.app/#speaker)** — In *Policy per App, Trust per Family*, I explored how Microsoft 365 handles trust across applications.
+- **[Black Hat India 2026 Briefings and Red x Blue Pill 2026](https://waris-damkham.netlify.app/#speaker)** — I spoke about how Microsoft 365 handles trust across applications and enforces Conditional Access.
 - **[Oblivion Token](https://waris-damkham.netlify.app/#projects)** — I created this identity research tool and presented it at **Black Hat Asia 2026 Arsenal** and **DEF CON Singapore 2026 Demo Labs**.
 - **[jailbreakit](https://github.com/Waariss/jailbreakit)** — I built a command-line tool that checks whether an iOS lab is ready for testing and generates a setup report.
 - **[uploadsmith-caido](https://github.com/Waariss/uploadsmith-caido)** — My Caido plugin puts file upload test presets directly in the request editor.
